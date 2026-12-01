@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="makroBg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2b2f" />
+      <stop offset="100%" stop-color="#1f2022" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#makroBg3)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  
+  <!-- Header -->
+  <rect x="24" y="20" width="752" height="42" rx="8" fill="#35363b" />
+  <circle cx="48" cy="41" r="5" fill="#ef4444" />
+  <circle cx="66" cy="41" r="5" fill="#f59e0b" />
+  <circle cx="84" cy="41" r="5" fill="#10b981" />
+  <text x="400" y="46" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Electronic Hospital Management System • REST API &amp; EHR</text>
+  <rect x="670" y="30" width="90" height="22" rx="11" fill="#b8deff" />
+  <text x="715" y="45" fill="#242426" font-family="'Fragment Mono', monospace" font-size="10" font-weight="bold" text-anchor="middle">DJANGO/FLASK</text>
+
+  <!-- Left Column: Doctor Appointments & Shifts -->
+  <g transform="translate(24, 78)">
+    <rect x="0" y="0" width="360" height="398" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)" />
+    <text x="24" y="36" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">Doctor Shift &amp; Booking Management</text>
+    <text x="24" y="56" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">AUTOMATED SLOT ALLOCATION</text>
+
+    <!-- Appointment Card 1 -->
+    <g transform="translate(20, 75)">
+      <rect x="0" y="0" width="320" height="84" rx="10" fill="#35363b" stroke="rgba(255,255,255,0.06)"/>
+      <circle cx="34" cy="42" r="18" fill="rgba(217, 255, 92, 0.15)"/>
+      <text x="34" y="47" fill="#d9ff5c" font-family="'Inter', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">DR</text>
+      <text x="64" y="34" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12" font-weight="600">Dr. A. Sharma (Cardiology)</text>
+      <text x="64" y="52" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="11">Patient: Ramesh Das • Slot: 10:30 AM</text>
+      <rect x="64" y="60" width="80" height="16" rx="8" fill="#10b981" fill-opacity="0.2"/>
+      <text x="104" y="72" fill="#10b981" font-family="'Fragment Mono', monospace" font-size="9" text-anchor="middle">CONFIRMED</text>
+    </g>
+
+    <!-- Appointment Card 2 -->
+    <g transform="translate(20, 175)">
+      <rect x="0" y="0" width="320" height="84" rx="10" fill="#35363b" stroke="rgba(255,255,255,0.06)"/>
+      <circle cx="34" cy="42" r="18" fill="rgba(192, 173, 255, 0.15)"/>
+      <text x="34" y="47" fill="#c0adff" font-family="'Inter', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">DR</text>
+      <text x="64" y="34" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12" font-weight="600">Dr. P. Mohanty (Neurology)</text>
+      <text x="64" y="52" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="11">Patient: Priya Jena • Slot: 11:15 AM</text>
+      <rect x="64" y="60" width="80" height="16" rx="8" fill="#d9ff5c" fill-opacity="0.2"/>
+      <text x="104" y="72" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="9" text-anchor="middle">IN SESSION</text>
+    </g>
+
+    <!-- Real-time Concurrency Stat -->
+    <g transform="translate(20, 275)">
+      <rect x="0" y="0" width="320" height="100" rx="10" fill="rgba(217, 255, 92, 0.05)" stroke="rgba(217, 255, 92, 0.2)"/>
+      <text x="20" y="30" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="10" font-weight="bold">CONCURRENCY &amp; LOCKING SAFETY</text>
+      <text x="20" y="52" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="11">Zero duplicate reservations.</text>
+      <text x="20" y="70" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="11">Atomic MySQL transactions protect appointments.</text>
+      <text x="20" y="88" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">HTTP 409 Conflict returned on overlap.</text>
+    </g>
+  </g>
+
+  <!-- Right Column: API Endpoints & Patient EHR -->
+  <g transform="translate(404, 78)">
+    <rect x="0" y="0" width="372" height="398" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)" />
+    <text x="24" y="36" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">RESTful API Architecture</text>
+    <text x="24" y="56" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">AUTHENTICATED JSON ENDPOINTS</text>
+
+    <!-- Endpoint 1 -->
+    <g transform="translate(20, 75)" font-family="'Fragment Mono', monospace" font-size="11">
+      <rect x="0" y="0" width="332" height="44" rx="8" fill="#35363b"/>
+      <rect x="12" y="10" width="54" height="24" rx="4" fill="#10b981"/>
+      <text x="39" y="26" fill="#242426" font-weight="bold" text-anchor="middle">POST</text>
+      <text x="78" y="27" fill="#ebeff5">/api/v1/appointments/book</text>
+    </g>
+
+    <!-- Endpoint 2 -->
+    <g transform="translate(20, 130)" font-family="'Fragment Mono', monospace" font-size="11">
+      <rect x="0" y="0" width="332" height="44" rx="8" fill="#35363b"/>
+      <rect x="12" y="10" width="54" height="24" rx="4" fill="#0284c7"/>
+      <text x="39" y="26" fill="#fff" font-weight="bold" text-anchor="middle">GET</text>
+      <text x="78" y="27" fill="#ebeff5">/api/v1/doctors/schedule</text>
+    </g>
+
+    <!-- Endpoint 3 -->
+    <g transform="translate(20, 185)" font-family="'Fragment Mono', monospace" font-size="11">
+      <rect x="0" y="0" width="332" height="44" rx="8" fill="#35363b"/>
+      <rect x="12" y="10" width="54" height="24" rx="4" fill="#f59e0b"/>
+      <text x="39" y="26" fill="#242426" font-weight="bold" text-anchor="middle">PUT</text>
+      <text x="78" y="27" fill="#ebeff5">/api/v1/patients/{id}/ehr</text>
+    </g>
+
+    <!-- Response Preview -->
+    <g transform="translate(20, 246)">
+      <rect x="0" y="0" width="332" height="132" rx="8" fill="#1b1c1e" stroke="rgba(255,255,255,0.06)"/>
+      <text x="14" y="24" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">RESPONSE STATUS: 200 OK (22ms)</text>
+      <text x="14" y="46" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="10">{ "status": "success", "booking_id": "MED-9812",</text>
+      <text x="14" y="66" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="10">  "doctor": "Dr. A. Sharma", "token": 14,</text>
+      <text x="14" y="86" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="10">  "authenticated": true, "ehr_updated": true }</text>
+      <text x="14" y="112" fill="#10b981" font-family="'Fragment Mono', monospace" font-size="9">✓ MySQL ACID Transaction Committed</text>
+    </g>
+  </g>
+</svg>

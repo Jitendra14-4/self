@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="titaniumBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="60%" stop-color="#0a0e1a" />
+      <stop offset="100%" stop-color="#04060a" />
+    </radialGradient>
+
+    <!-- Iron Man Armor Gradients -->
+    <linearGradient id="armorCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="35%" stop-color="#b91c1c" />
+      <stop offset="85%" stop-color="#7f1d1d" />
+      <stop offset="100%" stop-color="#450a0a" />
+    </linearGradient>
+
+    <linearGradient id="armorGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="40%" stop-color="#f59e0b" />
+      <stop offset="80%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+
+    <linearGradient id="armorDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#374151" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <!-- Arc Reactor Core Gradients -->
+    <radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#67e8f9" />
+      <stop offset="60%" stop-color="#06b6d4" />
+      <stop offset="90%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#082f49" />
+    </radialGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="coreBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur1" />
+      <feGaussianBlur stdDeviation="18" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="hudGlow">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Circular Outer Frame -->
+  <circle cx="300" cy="300" r="290" fill="url(#titaniumBg)" stroke="#1e293b" stroke-width="4" />
+  
+  <!-- Outer HUD Ring & Telemetry Marks -->
+  <circle cx="300" cy="300" r="280" fill="none" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="14 10 4 10" opacity="0.4" />
+  <circle cx="300" cy="300" r="268" fill="none" stroke="#f59e0b" stroke-width="1" stroke-dasharray="8 6" opacity="0.3" />
+  
+  <!-- Crosshair & Radar Rings -->
+  <g stroke="#00f2fe" stroke-width="1" opacity="0.25">
+    <line x1="300" y1="20" x2="300" y2="70" />
+    <line x1="300" y1="530" x2="300" y2="580" />
+    <line x1="20" y1="300" x2="70" y2="300" />
+    <line x1="530" y1="300" x2="580" y2="300" />
+    <circle cx="300" cy="300" r="200" fill="none" stroke-dasharray="2 12" />
+  </g>
+
+  <!-- Technical HUD Hex Grid Hints in Background -->
+  <g opacity="0.12" stroke="#00f2fe" fill="none">
+    <polygon points="120,180 140,170 160,180 160,200 140,210 120,200" />
+    <polygon points="160,180 180,170 200,180 200,200 180,210 160,200" />
+    <polygon points="400,180 420,170 440,180 440,200 420,210 400,200" />
+    <polygon points="440,180 460,170 480,180 480,200 460,210 440,200" />
+  </g>
+
+  <!-- Stylized Operative Silhouette with Stark Armor Integration -->
+  <!-- Torso / Armor Body -->
+  <path d="M 170 540 C 170 430, 220 390, 300 390 C 380 390, 430 430, 430 540 Z" fill="url(#armorCrimson)" stroke="#b91c1c" stroke-width="2" />
+  
+  <!-- Armor Shoulder Plates (Gold Inlays) -->
+  <path d="M 170 540 C 180 470, 210 430, 250 420 L 230 480 Z" fill="url(#armorGold)" opacity="0.9" />
+  <path d="M 430 540 C 420 470, 390 430, 350 420 L 370 480 Z" fill="url(#armorGold)" opacity="0.9" />
+
+  <!-- Titanium Collar Armor & Chest Inset -->
+  <path d="M 240 430 L 300 470 L 360 430 L 330 380 L 270 380 Z" fill="url(#armorDark)" stroke="#475569" stroke-width="1.5" />
+
+  <!-- Neck -->
+  <rect x="275" y="325" width="50" height="70" rx="8" fill="#1e293b" />
+
+  <!-- Head Base -->
+  <ellipse cx="300" cy="255" rx="70" ry="85" fill="#1e293b" stroke="#334155" stroke-width="2" />
+
+  <!-- Modern Technical Hair -->
+  <path d="M 230 240 C 230 170, 370 170, 370 240 C 350 185, 250 185, 230 240 Z" fill="#0f172a" />
+  <path d="M 235 220 Q 300 160 365 220 Q 330 190 235 220" fill="#1e293b" />
+
+  <!-- Stark Holographic HUD Visor / Smart Eyewear -->
+  <g filter="url(#hudGlow)">
+    <!-- Visor Frame -->
+    <path d="M 245 240 L 355 240 L 350 268 L 300 278 L 250 268 Z" fill="rgba(6, 182, 212, 0.25)" stroke="#00f2fe" stroke-width="2.5" />
+    <line x1="240" y1="245" x2="360" y2="245" stroke="#00f2fe" stroke-width="1.5" />
+    <!-- Visor Data HUD Elements -->
+    <rect x="260" y="248" width="28" height="12" fill="#00f2fe" opacity="0.8" rx="2" />
+    <rect x="312" y="248" width="28" height="12" fill="#00f2fe" opacity="0.8" rx="2" />
+    <circle cx="274" cy="254" r="3" fill="#ffffff" />
+    <circle cx="326" cy="254" r="3" fill="#ffffff" />
+  </g>
+
+  <!-- JITENDRA / STARK CHEST ARC REACTOR (Centerpiece) -->
+  <g transform="translate(300, 480)" filter="url(#coreBloom)">
+    <!-- Outer Reactor Armor Housing -->
+    <circle cx="0" cy="0" r="48" fill="#0f172a" stroke="#f59e0b" stroke-width="3" />
+    <!-- Concentric Energy Ring -->
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#00f2fe" stroke-width="2" stroke-dasharray="10 6" />
+    <!-- 8 Inductor Energy Coils -->
+    <g stroke="#f59e0b" stroke-width="3">
+      <line x1="0" y1="-38" x2="0" y2="-28" />
+      <line x1="27" y1="-27" x2="20" y2="-20" />
+      <line x1="38" y1="0" x2="28" y2="0" />
+      <line x1="27" y1="27" x2="20" y2="20" />
+      <line x1="0" y1="38" x2="0" y2="28" />
+      <line x1="-27" y1="27" x2="-20" y2="20" />
+      <line x1="-38" y1="0" x2="-28" y2="0" />
+      <line x1="-27" y1="-27" x2="-20" y2="-20" />
+    </g>
+    <!-- Inner Glowing Arc Core -->
+    <circle cx="0" cy="0" r="26" fill="url(#arcGlow)" />
+    <!-- Core Bright Point -->
+    <polygon points="0,-14 12,10 -12,10" fill="#ffffff" opacity="0.9" />
+  </g>
+
+  <!-- Stark Industries Brand Tag -->
+  <g transform="translate(300, 565)" text-anchor="middle">
+    <rect x="-85" y="-14" width="170" height="24" rx="12" fill="#0f172a" stroke="#00f2fe" stroke-width="1.5" />
+    <text x="0" y="3" fill="#00f2fe" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="bold" letter-spacing="2">STARK // JENA</text>
+  </g>
+</svg>

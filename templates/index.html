@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <title>Jitendra Kumar Jena — Python Full-Stack Developer & Quality Analyst | Makro Portfolio</title>
+  <meta name="description" content="Official portfolio of Jitendra Kumar Jena. 2+ years Enterprise Quality Analysis at RMC Govt., Python Full Stack Development (Django, Flask, REST), and RAG AI Engineering.">
+  <meta name="author" content="Jitendra Kumar Jena">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jitendra Kumar Jena — Python Full-Stack Developer & Quality Analyst">
+  <meta property="og:description" content="Modern developer portfolio showcasing enterprise QA, Python full-stack systems, RAG AI chatbot, and data analytics.">
+  <meta property="og:image" content="{{ url_for('static', filename='images/jitendra_profile.jpg') }}">
+
+  <!-- Google Fonts: Inter & Fragment Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Makro Design System CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#makroNav" data-bs-offset="100" tabindex="0">
+
+  <!-- ==========================================================================
+       FLOATING PILL NAVBAR (MAKRO HEADER)
+       ========================================================================== -->
+  <header class="makro-navbar-container">
+    <nav class="makro-navbar" id="makroNav">
+      <!-- Brand Logo -->
+      <a href="#home" class="makro-brand">
+        <span class="makro-brand-icon">J</span>
+        <span>JITENDRA KUMAR JENA</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="makro-nav-links d-none d-lg-flex">
+        <li><a href="#home" class="makro-nav-link active">Overview</a></li>
+        <li><a href="#capabilities" class="makro-nav-link">Capabilities</a></li>
+        <li><a href="#projects" class="makro-nav-link">Projects</a></li>
+        <li><a href="#labs" class="makro-nav-link">Interactive Labs</a></li>
+        <li><a href="#experience" class="makro-nav-link">Experience</a></li>
+        <li><a href="#education" class="makro-nav-link">Education</a></li>
+        <li><a href="#faq" class="makro-nav-link">FAQ</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="makro-nav-actions">
+        <a href="{{ url_for('download_resume') }}" class="btn-makro-secondary d-none d-sm-inline-flex" style="padding: 9px 18px; font-size: 0.8125rem;">
+          <i class="bi bi-file-earmark-pdf-fill text-danger"></i>
+          <span>Resume (PDF)</span>
+        </a>
+        <a href="#contact" class="btn-makro-primary" style="padding: 9px 20px; font-size: 0.8125rem;">
+          <span>Get in Touch</span>
+          <span class="btn-arrow-circle"><i class="bi bi-arrow-right"></i></span>
+        </a>
+        <button type="button" class="mobile-menu-toggle d-lg-none" id="mobileMenuToggle" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="makro-mobile-drawer" id="mobileDrawer">
+    <a href="#home" class="makro-nav-link">Overview</a>
+    <a href="#capabilities" class="makro-nav-link">Capabilities</a>
+    <a href="#projects" class="makro-nav-link">Projects</a>
+    <a href="#labs" class="makro-nav-link">Interactive Labs</a>
+    <a href="#experience" class="makro-nav-link">Experience & Education</a>
+    <a href="#faq" class="makro-nav-link">FAQ</a>
+    <a href="#contact" class="makro-nav-link">Contact</a>
+    <a href="{{ url_for('download_resume') }}" class="btn-makro-secondary w-100 justify-content-center mt-2">
+      <i class="bi bi-download me-1"></i> Download Official Resume (PDF)
+    </a>
+  </div>
+
+  <!-- ==========================================================================
+       HERO SECTION (MAKRO STAGE)
+       ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <!-- Hero Top Text Block -->
+      <div class="hero-header-box">
+        <div class="makro-badge">
+          <span class="pulse-dot"></span>
+          <span>✦ OPEN TO WORK • PYTHON FULL-STACK &amp; QUALITY ANALYST</span>
+        </div>
+
+        <h1 class="display-title">
+          Python Full Stack Development | Data Analytics &amp;  Enterprise Quality Assurance
+        </h1>
+
+        <p class="section-subtitle">
+          Hi, I'm <strong>Jitendra Kumar Jena</strong>. IT professional with <strong>2+ years of enterprise Quality Analysis</strong> on Government Systems, full-stack web architecture using <strong>Python, Django, Flask, and MySQL</strong> and along with Data Analysis using <strong> Excel, SQL, Python, Pandas, NumPy, and Power BI</strong> My expertise includes software testing, debugging, data cleaning, data visualization, and developing scalable web applications.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-actions">
+          <a href="#projects" class="btn-makro-primary">
+            <span>Explore Featured Projects</span>
+            <span class="btn-arrow-circle"><i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="{{ url_for('download_resume') }}" class="btn-makro-secondary">
+            <i class="bi bi-download text-dark"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <!-- Quick Info Chips -->
+        <div class="hero-contact-chips">
+          <span class="hero-chip-link"><i class="bi bi-geo-alt-fill text-danger"></i> Kendrapara, Odisha, India</span>
+          <a href="mailto:jitendrax144@gmail.com" class="hero-chip-link"><i class="bi bi-envelope-fill text-primary"></i> jitendrax144@gmail.com</a>
+          <a href="tel:+919348896398" class="hero-chip-link"><i class="bi bi-telephone-fill text-success"></i> +91-9348896398</a>
+          <a href="https://github.com/Jitendra14-4" target="_blank" rel="noopener" class="hero-chip-link"><i class="bi bi-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/jitendrax144/" target="_blank" rel="noopener" class="hero-chip-link"><i class="bi bi-linkedin text-info"></i> LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Hero Showcase Stage Frame -->
+      <div class="makro-hero-stage">
+        <div class="hero-stage-inner">
+          
+          <!-- Left: Professional Portrait -->
+          <div class="hero-photo-wrapper">
+            <img src="{{ url_for('static', filename='images/jitendra_profile.jpg') }}" alt="Jitendra Kumar Jena" class="hero-portrait-img">
+            <div class="hero-photo-gradient-vignette"></div>
+
+            <!-- Floating Status Badges -->
+            <div class="floating-stage-badge badge-top-left">
+              <span></span>
+            </div>
+            <div class="floating-stage-badge badge-bottom-right">
+           
+              <span></span>
+            </div>
+          </div>
+
+          <!-- Right: Telemetry & Metrics Grid -->
+          <div class="hero-telemetry-box">
+            <div class="hero-telemetry-header">
+              <span class="makro-badge badge-lime mb-2">VERIFIED OPERATIONAL TELEMETRY</span>
+              <h3>System-Level Quality &amp; Full-Stack Precision</h3>
+              <p>Specialized in rigorous backend validation, database transaction integrity, and end-to-end Python microservices.</p>
+            </div>
+
+            <!-- 4 Metrics Cards -->
+            <div class="hero-stats-grid">
+              <div class="hero-stat-card">
+                <div class="stat-value">2+ Yrs</div>
+                <span class="stat-label">Enterprise QA</span>
+                <p class="stat-desc">Govt. Paddy Management System: system validation &amp; transaction accuracy.</p>
+              </div>
+
+              <!-- <div class="hero-stat-card">
+                <div class="stat-value">90%</div>
+                <span class="stat-label">RAG Test Accuracy</span>
+                <p class="stat-desc">Student academic QA chatbot with in-memory cached vector embeddings.</p>
+              </div> -->
+
+              <div class="hero-stat-card">
+                <div class="stat-value">8.00</div>
+                <span class="stat-label">CGPA / 10</span>
+                <p class="stat-desc">B.Tech in Computer Science &amp; Engineering, NM Institute of Tech.</p>
+              </div>
+
+              <div class="hero-stat-card">
+                <div class="stat-value">100%</div>
+                <span class="stat-label">Data Integrity</span>
+                <p class="stat-desc">Zero unresolved mismatches across validated database pipelines.</p>
+              </div>
+            </div>
+
+            <!-- Live Status Bar -->
+            <div class="hero-live-status-bar">
+              <div class="status-indicator-live">
+                <span class="pulse-dot"></span>
+                <span>STATUS: <span class="status-text-highlight">DEPLOYMENT READY</span></span>
+              </div>
+              <div class="text-mono" style="font-size: 0.75rem; opacity: 0.85;">
+                PYTHON 3.14 • FLASK • DJANGO • SQL
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INFINITE MARQUEE (MAKRO TICKER)
+       ========================================================================== -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <!-- Set 1 -->
+      <span class="tech-ticker-pill"><i class="bi bi-code-slash"></i> Python 3.14</span>
+      <span class="tech-ticker-pill"><i class="bi bi-layers-fill"></i> Django &amp; Flask</span>
+      <span class="tech-ticker-pill"><i class="bi bi-shield-check"></i> Quality Analysis &amp; Testing</span>
+      <span class="tech-ticker-pill"><i class="bi bi-cpu-fill"></i> RAG &amp; Vector Embeddings</span>
+      <span class="tech-ticker-pill"><i class="bi bi-database-fill"></i> MySQL &amp; SQLite</span>
+      <span class="tech-ticker-pill"><i class="bi bi-graph-up-arrow"></i> Pandas &amp; NumPy</span>
+      <span class="tech-ticker-pill"><i class="bi bi-bar-chart-fill"></i> Power BI &amp; Tableau</span>
+      <span class="tech-ticker-pill"><i class="bi bi-robot"></i> Scikit-Learn Machine Learning</span>
+      <span class="tech-ticker-pill"><i class="bi bi-git"></i> Git &amp; GitHub Version Control</span>
+      <span class="tech-ticker-pill"><i class="bi bi-lightning-charge-fill"></i> RESTful API Architecture</span>
+      <span class="tech-ticker-pill"><i class="bi bi-server"></i> Database Transaction Validation</span>
+
+      <!-- Set 2 (Duplicate for Seamless Loop) -->
+      <span class="tech-ticker-pill"><i class="bi bi-code-slash"></i> Python 3.14</span>
+      <span class="tech-ticker-pill"><i class="bi bi-layers-fill"></i> Django &amp; Flask</span>
+      <span class="tech-ticker-pill"><i class="bi bi-shield-check"></i> Quality Analysis &amp; Testing</span>
+      <span class="tech-ticker-pill"><i class="bi bi-cpu-fill"></i> RAG &amp; Vector Embeddings</span>
+      <span class="tech-ticker-pill"><i class="bi bi-database-fill"></i> MySQL &amp; SQLite</span>
+      <span class="tech-ticker-pill"><i class="bi bi-graph-up-arrow"></i> Pandas &amp; NumPy</span>
+      <span class="tech-ticker-pill"><i class="bi bi-bar-chart-fill"></i> Power BI &amp; Tableau</span>
+      <span class="tech-ticker-pill"><i class="bi bi-robot"></i> Scikit-Learn Machine Learning</span>
+      <span class="tech-ticker-pill"><i class="bi bi-git"></i> Git &amp; GitHub Version Control</span>
+      <span class="tech-ticker-pill"><i class="bi bi-lightning-charge-fill"></i> RESTful API Architecture</span>
+      <span class="tech-ticker-pill"><i class="bi bi-server"></i> Database Transaction Validation</span>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: BENTO GRID — CORE CAPABILITIES (MAKRO FEATURE GRID)
+       ========================================================================== -->
+  <section class="bento-section" id="capabilities">
+    <div class="container">
+      <div class="text-center">
+        <div class="makro-badge badge-lavender mb-3">ENGINEERING FOUNDATIONS</div>
+        <h2 class="section-title">High-Impact Capabilities Built on Real Experience</h2>
+        <p class="section-subtitle mx-auto">
+          From validating high-volume state government platforms to deploying full-stack web applications and modern AI pipelines.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        
+        <!-- Bento 1: Enterprise QA (Large Span 8) -->
+        <div class="bento-card bento-col-8">
+          <div>
+            <div class="bento-card-icon">
+              <i class="bi bi-patch-check-fill text-success"></i>
+            </div>
+            <div class="makro-badge badge-lime mb-2">2 YEARS ENTERPRISE QA</div>
+            <h3 class="bento-card-title">Government Paddy Management System QA</h3>
+            <p class="bento-card-desc">
+              Dedicated system-level Quality Analysis for the Government of Odisha (RMC Govt.). Conducting rigorous verification of backend transactions, database consistency, multi-user concurrency, and generated government procurement outputs to eliminate data mismatches before production sign-off.
+            </p>
+
+            <!-- Simulated QA Checklist Widget -->
+            <div class="qa-checklist-widget">
+              <div class="qa-checklist-item">
+                <span class="qa-check-icon"><i class="bi bi-check-lg"></i></span>
+                <span>System-level transaction integrity and database audit logging</span>
+              </div>
+              <div class="qa-checklist-item">
+                <span class="qa-check-icon"><i class="bi bi-check-lg"></i></span>
+                <span>Backend data flow verification &amp; discrepancy isolation</span>
+              </div>
+              <div class="qa-checklist-item">
+                <span class="qa-check-icon"><i class="bi bi-check-lg"></i></span>
+                <span>Defect lifecycle documentation, triage, and regression retesting</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-sub-chips">
+            <span class="bento-chip">System Testing</span>
+            <span class="bento-chip">Backend Data Flow</span>
+            <span class="bento-chip">Database Audit</span>
+            <span class="bento-chip">Retesting &amp; Verification</span>
+            <span class="bento-chip">Defect Reporting</span>
+          </div>
+        </div>
+
+        <!-- Bento 2: RAG & AI Engineering (Span 4, Dark Theme) -->
+        <div class="bento-card bento-col-4 bento-card-dark">
+          <div>
+            <div class="bento-card-icon">
+              <i class="bi bi-cpu-fill"></i>
+            </div>
+            <div class="makro-badge badge-lime mb-2" style="background:#d9ff5c; color:#242426;">90% RETRIEVAL ACCURACY</div>
+            <h3 class="bento-card-title">RAG &amp; Vector Embeddings</h3>
+            <p class="bento-card-desc">
+              Engineered a domain-specialized Retrieval-Augmented Generation (RAG) QA assistant for academic portals. Integrated in-memory caching of semantic embeddings to dramatically accelerate retrieval latency while sustaining 90% validated test accuracy.
+            </p>
+          </div>
+
+          <div class="bento-sub-chips">
+            <span class="bento-chip">RAG Architecture</span>
+            <span class="bento-chip">Embeddings Cache</span>
+            <span class="bento-chip">Vector Similarity</span>
+            <span class="bento-chip">Flask Integration</span>
+          </div>
+        </div>
+
+        <!-- Bento 3: Full Stack Web Architecture (Span 4) -->
+        <div class="bento-card bento-col-4">
+          <div>
+            <div class="bento-card-icon">
+              <i class="bi bi-layers-fill text-primary"></i>
+            </div>
+            <div class="makro-badge mb-2">FULL-STACK ARCHITECTURE</div>
+            <h3 class="bento-card-title">Python, Django &amp; Flask APIs</h3>
+            <p class="bento-card-desc">
+              Crafting modular RESTful microservices, role-based authentication, and responsive frontend interfaces using HTML5, CSS3, JavaScript, and Bootstrap. Experienced with end-to-end deployment, database ORMs, and secure state handling.
+            </p>
+          </div>
+
+          <div class="bento-sub-chips">
+            <span class="bento-chip">Django</span>
+            <span class="bento-chip">Flask</span>
+            <span class="bento-chip">REST APIs</span>
+            <span class="bento-chip">MySQL / SQLite</span>
+            <span class="bento-chip">Bootstrap 5</span>
+          </div>
+        </div>
+
+        <!-- Bento 4: Data Science & Analytics (Span 8) -->
+        <div class="bento-card bento-col-8">
+          <div>
+            <div class="bento-card-icon">
+              <i class="bi bi-bar-chart-steps text-info"></i>
+            </div>
+            <div class="makro-badge badge-sky mb-2">DATA SCIENCE &amp; ANALYTICS</div>
+            <h3 class="bento-card-title">Exploratory Analytics &amp; Machine Learning Pipelines</h3>
+            <p class="bento-card-desc">
+              Transforming complex transactional and agricultural sensor data into high-value intelligence. Proficient with Pandas data cleaning, Scikit-learn classification and regression models, and executive dashboards built in Power BI, Tableau, and Matplotlib.
+            </p>
+
+            <div class="row g-3 mt-2">
+              <div class="col-md-6">
+                <div class="p-3 bg-light rounded-3">
+                  <div class="fw-bold mb-1"><i class="bi bi-moisture text-primary me-2"></i>Paddy Moisture System</div>
+                  <div class="small text-muted">Evaluates agricultural grain suitability thresholds against statutory procurement guidelines.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 bg-light rounded-3">
+                  <div class="fw-bold mb-1"><i class="bi bi-graph-up text-success me-2"></i>Sales KPI Dashboard</div>
+                  <div class="small text-muted">SQL-driven aggregations, profit leak detection, and interactive visual performance charts.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-sub-chips">
+            <span class="bento-chip">Pandas &amp; NumPy</span>
+            <span class="bento-chip">Scikit-Learn</span>
+            <span class="bento-chip">Power BI</span>
+            <span class="bento-chip">Tableau</span>
+            <span class="bento-chip">SQL Analysis</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: INTERACTIVE ENGINEERING LABS (MAKRO SANDBOXES)
+       ========================================================================== -->
+  <section class="labs-section" id="labs">
+    <div class="container">
+      <div class="text-center">
+        <div class="makro-badge badge-lime mb-3">LIVE DEMONSTRATION SUITE</div>
+        <h2 class="section-title">Interactive Engineering Sandboxes</h2>
+        <p class="section-subtitle mx-auto">
+          Test real algorithms developed by Jitendra. Experience the agricultural grain compliance evaluator and the in-memory RAG embeddings cache simulator live!
+        </p>
+      </div>
+
+      <div class="sandbox-container">
+        
+        <!-- Lab Tabs -->
+        <div class="sandbox-tabs">
+          <button type="button" class="sandbox-tab-btn active" data-bs-target="#tabMoisture" onclick="switchTab(this, 'tabMoisture')">
+            <i class="bi bi-moisture me-1"></i> Paddy Moisture Decision Engine
+          </button>
+          <button type="button" class="sandbox-tab-btn" data-bs-target="#tabRag" onclick="switchTab(this, 'tabRag')">
+            <i class="bi bi-cpu me-1"></i> RAG Vector Cache Simulator
+          </button>
+        </div>
+
+        <!-- Sandbox Panel 1: Paddy Moisture Engine -->
+        <div class="sandbox-panel active" id="tabMoisture">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+              <h4 class="fw-bold mb-2">Government Grain Moisture Compliance Analyzer</h4>
+              <p class="text-muted small mb-4">
+                Simulates the backend algorithm built for government paddy procurement. Adjust moisture content and storage temperature to compute suitability status.
+              </p>
+
+              <!-- Moisture Slider -->
+              <div class="slider-control-group">
+                <div class="slider-label-row">
+                  <span>Grain Moisture Content (%)</span>
+                  <span class="fw-bold text-dark" id="moistureValueDisplay">13.5%</span>
+                </div>
+                <input type="range" class="makro-range-input" id="moistureRange" min="10.0" max="24.0" step="0.1" value="13.5">
+                <div class="d-flex justify-content-between text-muted text-mono" style="font-size: 0.75rem; margin-top: 4px;">
+                  <span>10.0% (Dry)</span>
+                  <span class="text-success fw-bold">14.0% (Govt Limit)</span>
+                  <span>24.0% (Wet)</span>
+                </div>
+              </div>
+
+              <!-- Temperature Slider -->
+              <div class="slider-control-group">
+                <div class="slider-label-row">
+                  <span>Ambient Godown Temperature (°C)</span>
+                  <span class="fw-bold text-dark" id="tempValueDisplay">28°C</span>
+                </div>
+                <input type="range" class="makro-range-input" id="tempRange" min="15" max="45" step="1" value="28">
+              </div>
+
+              <button type="button" class="btn-makro-primary" id="evaluateMoistureBtn">
+                <span>Evaluate Sample Batch</span>
+                <span class="btn-arrow-circle"><i class="bi bi-arrow-clockwise"></i></span>
+              </button>
+            </div>
+
+            <!-- Decision Output Box -->
+            <div class="col-lg-6">
+              <div class="decision-output-box" id="moistureOutputBox">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="makro-badge badge-dark text-mono" style="font-size: 0.75rem;">BATCH AUDIT TELEMETRY</span>
+                  <span class="text-mono small text-muted">ID: #OD-PADDY-2026</span>
+                </div>
+                <h5 class="fw-bold mb-2" id="moistureResultTitle">STATUS: APPROVED FOR PROCUREMENT</h5>
+                <p class="small mb-3" id="moistureResultDesc">
+                  Grain moisture satisfies statutory Mandi procurement ceiling (<= 14.0%). Safe for central godown storage and long-term milling without microbial heating.
+                </p>
+                <div class="p-2 bg-white rounded-2 border text-mono" style="font-size: 0.8125rem;" id="moistureResultMetric">
+                  Moisture Delta: 0.5% safe margin • Shelf Life: 12-18 Months
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sandbox Panel 2: RAG Vector Cache Simulator -->
+        <div class="sandbox-panel" id="tabRag">
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <h4 class="fw-bold mb-2">In-Memory Cached RAG Retrieval Engine</h4>
+              <p class="text-muted small mb-3">
+                Select a sample inquiry or type your query to test the high-speed embedding cache developed for academic operations.
+              </p>
+
+              <div class="rag-query-chips">
+                <button type="button" class="rag-chip-btn" data-query="How does the RAG system retrieve student exam marks?">
+                  Student Marks Retrieval
+                </button>
+                <button type="button" class="rag-chip-btn" data-query="What are the government paddy procurement moisture standards?">
+                  Moisture Standards
+                </button>
+                <button type="button" class="rag-chip-btn" data-query="How does doctor appointment scheduling prevent double-booking?">
+                  Doctor Scheduling
+                </button>
+              </div>
+
+              <div class="mb-3">
+                <input type="text" class="form-control makro-input text-dark" id="ragQueryInput" placeholder="Type or select a query above..." value="How does the RAG system retrieve student exam marks?" style="background:#f1f5f9; border-color:#cbd5e1;">
+              </div>
+
+              <button type="button" class="btn-makro-primary" id="runRagQueryBtn">
+                <span>Execute Vector Query</span>
+                <span class="btn-arrow-circle"><i class="bi bi-search"></i></span>
+              </button>
+            </div>
+
+            <!-- Terminal Output -->
+            <div class="col-lg-6">
+              <div style="background:#242426; border-radius:12px; padding:20px; color:#ebeff5; font-family:'Fragment Mono', monospace; font-size:0.8125rem; min-height:220px; box-shadow:0 8px 24px rgba(0,0,0,0.15);" id="ragConsoleLog">
+                <span style="color:#d9ff5c;">[SYSTEM] Vector Retrieval &amp; Embeddings Cache Online.</span><br>
+                <span style="color:#a5b2cf;">Click "Execute Vector Query" to inspect cache hit metrics and semantic similarity...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab Switch Script Helper -->
+  <script>
+    function switchTab(btn, tabId) {
+      document.querySelectorAll('.sandbox-tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.sandbox-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+
+  <!-- ==========================================================================
+       SECTION: PROJECTS SHOWCASE (MAKRO CARDS)
+       ========================================================================== -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="text-center">
+        <div class="makro-badge badge-dark mb-3">PRODUCTION REPOSITORIES</div>
+        <h2 class="section-title">Engineered Projects &amp; Solutions</h2>
+        <p class="section-subtitle mx-auto">
+          Explore production-grade full-stack systems, machine learning prediction models, and analytics dashboards.
+        </p>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="projects-filter-bar">
+        <button type="button" class="filter-pill-btn active" data-filter="all">All Systems (6)</button>
+        <button type="button" class="filter-pill-btn" data-filter="fullstack">Full-Stack Web</button>
+        <button type="button" class="filter-pill-btn" data-filter="ai-ml">AI &amp; Machine Learning</button>
+        <button type="button" class="filter-pill-btn" data-filter="data-analysis">Data Analytics</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="projects-grid">
+        {% for proj in projects %}
+        <div class="project-card" data-category="{{ proj.category }}">
+          <div class="project-card-visual">
+            <img src="{{ url_for('static', filename=proj.image_static) }}" alt="{{ proj.title }}">
+            <div class="project-category-tag">
+              <span class="makro-badge badge-lime text-uppercase" style="font-size: 0.6875rem;">
+                {{ proj.category }}
+              </span>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div>
+              <h3 class="project-title">{{ proj.title }}</h3>
+              <p class="project-summary">{{ proj.short_description }}</p>
+
+              <!-- Technologies List -->
+              <div class="project-tech-tags">
+                {% for tech in proj.tech_list %}
+                <span class="tech-tag">{{ tech }}</span>
+                {% endfor %}
+              </div>
+            </div>
+
+            <!-- Card Actions -->
+            <div class="project-card-footer">
+              <button type="button" class="project-action-link" data-inspect-project="{{ proj.slug }}">
+                <i class="bi bi-info-circle-fill"></i> Inspect Specs
+              </button>
+              <a href="{{ proj.github_url }}" target="_blank" rel="noopener" class="project-action-link">
+                <i class="bi bi-github"></i> Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: PROFESSIONAL EXPERIENCE & TIMELINE (MAKRO STYLE)
+       ========================================================================== -->
+  <section class="timeline-section" id="experience">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="makro-badge badge-lavender mb-3">CAREER JOURNEY</div>
+        <h2 class="section-title">Work Experience &amp; Professional Roles</h2>
+        <p class="section-subtitle mx-auto">
+          Verified industry tenure validating government applications and developing production web software.
+        </p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          
+          <!-- Experience Card 1 -->
+          <div class="timeline-card">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Quality Analyst</h3>
+                <div class="timeline-company"><i class="bi bi-building me-1"></i> RMC Govt. — Government of Odisha</div>
+              </div>
+              <div class="makro-badge badge-lime">
+                <span class="pulse-dot"></span>
+                <span>DECEMBER 2024 – PRESENT (2026)</span>
+              </div>
+            </div>
+
+            <ul class="timeline-bullet-list">
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Working on the <strong>Government Paddy Management System</strong>, conducting system-level quality analysis and validating end-to-end application functionality across high-volume agricultural operations.</span>
+              </li>
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Checking backend processes, data flows, database records, system transactions, and generated financial/procurement outputs to ensure 100% accuracy and regulatory compliance.</span>
+              </li>
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Identifying bugs, data mismatches, race conditions, and functional defects during system testing; reporting detailed reproduction steps to the development engineering team.</span>
+              </li>
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Performing regression retesting and verification after defect resolution to guarantee software stability before production deployment.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="timeline-card">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Python Full-Stack Development Intern</h3>
+                <div class="timeline-company"><i class="bi bi-briefcase-fill me-1"></i> SEEREE, Bhubaneswar, Odisha</div>
+              </div>
+              <div class="makro-badge badge-sky">
+                <span>JUNE 2023 – OCTOBER 2024</span>
+              </div>
+            </div>
+
+            <ul class="timeline-bullet-list">
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Developed and deployed full-stack web applications using <strong>Python, Django, HTML5, CSS3, JavaScript, and Bootstrap</strong>.</span>
+              </li>
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Engineered responsive frontends, integrated RESTful APIs, executed database CRUD operations, and implemented rigorous application debugging and testing.</span>
+              </li>
+              <li class="timeline-bullet-item">
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Utilized <strong>Git and GitHub</strong> for version control, branch management, collaborative code reviews, and deployment pipelines.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: EDUCATION & ACCREDITED CERTIFICATIONS
+       ========================================================================== -->
+  <section class="cert-section" id="education">
+    <div class="container">
+      <div class="text-center">
+        <div class="makro-badge badge-sky mb-3">ACADEMIC &amp; CREDENTIALS</div>
+        <h2 class="section-title">Education &amp; Professional Certifications</h2>
+        <p class="section-subtitle mx-auto">
+          Academic foundation in Computer Science &amp; Engineering supplemented by industry-recognized AI and development certifications.
+        </p>
+      </div>
+
+      <!-- Education Cards -->
+      <div class="row g-4 mt-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="timeline-card h-100 mb-0">
+            <span class="makro-badge badge-lime mb-2">CGPA: 8.00 / 10</span>
+            <h4 class="fw-bold mb-1">B.Tech in Computer Science &amp; Engineering</h4>
+            <p class="text-muted small mb-3">NM Institute of Engineering and Technology</p>
+            <div class="text-mono small text-secondary">2018 – 2022 • Core Computer Science</div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="timeline-card h-100 mb-0">
+            <span class="makro-badge badge-lavender mb-2">54.5% Science</span>
+            <h4 class="fw-bold mb-1">Intermediate (Class XII)</h4>
+            <p class="text-muted small mb-3">Ganesh Institute of Technology, BBSR</p>
+            <div class="text-mono small text-secondary">2016 – 2018 • Science Stream</div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="timeline-card h-100 mb-0">
+            <span class="makro-badge badge-sky mb-2">74.5% Science</span>
+            <h4 class="fw-bold mb-1">Matriculation (Class X)</h4>
+            <p class="text-muted small mb-3">Laxmi Baraha High School, Hatina</p>
+            <div class="text-mono small text-secondary">2015 • High School Certification</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications Grid -->
+      <h3 class="text-center mt-5 mb-3 fw-bold">Accredited Certifications</h3>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div>
+            <div class="cert-issuer">EY &amp; MICROSOFT</div>
+            <h4 class="cert-title">AI Skills Passport for Older Adults</h4>
+          </div>
+          <div class="makro-badge badge-lime text-mono" style="font-size: 0.6875rem;">VERIFIED CREDENTIAL</div>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-issuer">FUTURE AGENTS</div>
+            <h4 class="cert-title">Agentic AI Assessment</h4>
+          </div>
+          <div class="makro-badge badge-lavender text-mono" style="font-size: 0.6875rem;">AGENTIC AI CERTIFIED</div>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-issuer">FOUNDATIONAL COURSE</div>
+            <h4 class="cert-title">LLM for Young Developers</h4>
+          </div>
+          <div class="makro-badge badge-sky text-mono" style="font-size: 0.6875rem;">GENAI FOUNDATIONS</div>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-issuer">SEEREE BHUBANESWAR</div>
+            <h4 class="cert-title">Python Full-Stack Development Certificate</h4>
+          </div>
+          <div class="makro-badge badge-dark text-mono" style="font-size: 0.6875rem;">PROFESSIONAL INTERN</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: RECRUITER FAQ (MAKRO STYLE)
+       ========================================================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="text-center">
+        <div class="makro-badge badge-dark mb-3">COMMON INQUIRIES</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle mx-auto">
+          Key insights for engineering recruiters, technical hiring managers, and prospective collaborators.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        
+        <div class="faq-item active">
+          <button type="button" class="faq-question-btn">
+            <span>What target roles is Jitendra best suited for?</span>
+            <i class="bi bi-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            Jitendra brings a unique blend of <strong>2 years in enterprise Quality Analysis</strong> on mission-critical state systems, paired with active <strong>Python Full-Stack development</strong> (Django, Flask, REST APIs) and <strong>Data Science/AI skills</strong> (RAG, Machine Learning, Pandas, SQL). He is ideal for Python Developer, QA Automation / Quality Analyst, Full-Stack Engineer, and Associate AI/ML Engineer roles.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>What was Jitendra's primary responsibility at RMC Govt.?</span>
+            <i class="bi bi-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            At RMC Govt., Jitendra has been performing system-level QA for the <strong>Government Paddy Management System</strong>. His responsibilities encompass end-to-end backend validation, data integrity verification, database audit log checks, isolating transaction errors, filing actionable bug reports, and performing regression retesting after fixes.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>How does Jitendra implement RAG and Generative AI?</span>
+            <i class="bi bi-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            In his Student Management System project, Jitendra engineered a Retrieval-Augmented Generation (RAG) assistant that indexes institutional knowledge into vector embeddings. To achieve high retrieval throughput, he implemented an in-memory caching mechanism for embeddings, achieving 90% verified test accuracy with low sub-second response times.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>What databases and tools does Jitendra work with?</span>
+            <i class="bi bi-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            His core technical stack features <strong>MySQL, SQLite, and MongoDB</strong> for relational and document data storage; <strong>Pandas, NumPy, Matplotlib, and Seaborn</strong> for exploratory analytics; <strong>Power BI and Tableau</strong> for executive dashboards; and <strong>Git / GitHub</strong> for collaborative version control.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>Is Jitendra available for immediate joining or remote work?</span>
+            <i class="bi bi-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            Yes! Jitendra is open to full-time on-site, hybrid, or remote positions. You can directly contact him via email at <strong>jitendrax144@gmail.com</strong> or phone at <strong>+91-9348896398</strong>.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION: MAKRO DARK CALL-TO-ACTION & CONTACT SECTION
+       ========================================================================== -->
+  <section class="cta-contact-section" id="contact">
+    <div class="container">
+      <div class="makro-dark-container">
+        <div class="cta-grid">
+          
+          <!-- Left Column -->
+          <div class="cta-left">
+            <span class="makro-badge badge-lime mb-3" style="background:#d9ff5c; color:#242426;">LET'S CONNECT</span>
+            <h2>Ready to Deploy Resilient Software &amp; AI Systems?</h2>
+            <p>
+              Whether you are hiring for full-stack engineering, enterprise QA validation, or intelligent AI pipelines, I am eager to contribute immediately to your team's mission.
+            </p>
+
+            <div class="cta-contact-list">
+              <div class="cta-contact-item">
+                <i class="bi bi-envelope-fill"></i>
+                <div>
+                  <span class="text-mono small d-block opacity-75">DIRECT EMAIL</span>
+                  <strong>jitendrax144@gmail.com</strong>
+                </div>
+              </div>
+
+              <div class="cta-contact-item">
+                <i class="bi bi-telephone-fill"></i>
+                <div>
+                  <span class="text-mono small d-block opacity-75">PHONE / WHATSAPP</span>
+                  <strong>+91-9348896398</strong>
+                </div>
+              </div>
+
+              <div class="cta-contact-item">
+                <i class="bi bi-geo-alt-fill"></i>
+                <div>
+                  <span class="text-mono small d-block opacity-75">LOCATION</span>
+                  <strong>Kendrapara, Odisha, India</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Additional Buttons -->
+            <div class="d-flex flex-wrap gap-3">
+              <a href="{{ url_for('download_resume') }}" class="btn-makro-lime">
+                <i class="bi bi-file-earmark-pdf-fill me-1"></i> Download Resume
+              </a>
+              <button type="button" class="btn-makro-secondary" id="openDbInspectorBtn" style="background:rgba(255,255,255,0.12); color:#fff !important; border-color:rgba(255,255,255,0.2);">
+                <i class="bi bi-database me-1"></i> View SQLite Inquiries
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Form -->
+          <div class="makro-form-box">
+            <form id="makroContactForm">
+              <!-- Honeypot anti-spam trap -->
+              <input type="text" name="website" class="sr-only-trap" tabindex="-1" autocomplete="off">
+
+              <div class="makro-input-group">
+                <label class="makro-input-label" for="contactName">YOUR NAME *</label>
+                <input type="text" id="contactName" name="name" class="makro-input" placeholder="e.g. Sarah Jenkins" required>
+              </div>
+
+              <div class="makro-input-group">
+                <label class="makro-input-label" for="contactEmail">EMAIL ADDRESS *</label>
+                <input type="email" id="contactEmail" name="email" class="makro-input" placeholder="e.g. sarah@company.com" required>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6 makro-input-group">
+                  <label class="makro-input-label" for="contactPhone">PHONE (OPTIONAL)</label>
+                  <input type="tel" id="contactPhone" name="phone" class="makro-input" placeholder="+1 (555) 019-2834">
+                </div>
+                <div class="col-md-6 makro-input-group">
+                  <label class="makro-input-label" for="contactSubject">SUBJECT *</label>
+                  <input type="text" id="contactSubject" name="subject" class="makro-input" placeholder="Role Inquiry / Project" required>
+                </div>
+              </div>
+
+              <div class="makro-input-group">
+                <label class="makro-input-label" for="contactMessage">MESSAGE *</label>
+                <textarea id="contactMessage" name="message" class="makro-input" placeholder="Share your project requirements, team opening, or questions..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-makro-primary w-100 justify-content-center" id="contactSubmitBtn">
+                <span id="contactBtnText">Send Message</span>
+                <span class="btn-arrow-circle"><i class="bi bi-send-fill"></i></span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MODAL 1: PROJECT ARCHITECTURE & SPECS MODAL
+       ========================================================================== -->
+  <div class="makro-modal-backdrop" id="projectModal">
+    <div class="makro-modal-dialog">
+      <button type="button" class="makro-modal-close-btn" id="closeModalBtn" aria-label="Close modal">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <span class="makro-badge badge-lime mb-2" id="modalBadge">SYSTEM SPECIFICATION</span>
+      <h3 class="fw-bold mb-3" id="modalTitle">Project Title</h3>
+
+      <div class="mb-4">
+        <h6 class="text-mono text-muted mb-2">SYSTEM OVERVIEW</h6>
+        <p class="text-secondary" id="modalOverview"></p>
+      </div>
+
+      <div class="mb-4">
+        <h6 class="text-mono text-muted mb-2">ENGINEERING ARCHITECTURE</h6>
+        <ul class="timeline-bullet-list" id="modalArchitectureList"></ul>
+      </div>
+
+      <div class="p-3 bg-light rounded-3 mb-4 border">
+        <h6 class="text-mono text-dark fw-bold mb-1"><i class="bi bi-trophy-fill text-warning me-2"></i>KEY IMPACT &amp; OUTCOMES</h6>
+        <p class="small text-muted mb-0" id="modalOutcomes"></p>
+      </div>
+
+      <div class="d-flex justify-content-end gap-2">
+        <a href="#" target="_blank" rel="noopener" class="btn-makro-primary" id="modalGithubBtn">
+          <i class="bi bi-github"></i>
+          <span>View GitHub Source</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 2: SQLITE DATABASE INSPECTOR MODAL
+       ========================================================================== -->
+  <div class="makro-modal-backdrop" id="dbInspectorModal">
+    <div class="makro-modal-dialog" style="max-width: 880px;">
+      <button type="button" class="makro-modal-close-btn" id="closeDbModalBtn" aria-label="Close modal">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <div class="d-flex align-items-center gap-2 mb-2">
+        <span class="makro-badge badge-dark text-mono">SQLITE RELATIONAL CORE</span>
+        <span class="makro-badge badge-lime text-mono">TABLE: contacts</span>
+      </div>
+      <h4 class="fw-bold mb-2">Live Inquiries Database Inspector</h4>
+      <p class="text-muted small mb-4">
+        Demonstrates the live SQLite storage layer. Every contact transmission is sanitized, parameterized, and saved with a unique identifier.
+      </p>
+
+      <div class="table-responsive">
+        <table class="table table-hover align-middle" style="font-size: 0.875rem;">
+          <thead class="table-light text-mono">
+            <tr>
+              <th>ID</th>
+              <th>SENDER</th>
+              <th>SUBJECT</th>
+              <th>MESSAGE EXCERPT</th>
+              <th>TIMESTAMP</th>
+            </tr>
+          </thead>
+          <tbody id="dbInquiriesTableBody">
+            <tr>
+              <td colspan="5" class="text-center py-3 text-muted">Loading inquiries from SQLite database...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER (MAKRO MINIMALIST)
+       ========================================================================== -->
+  <footer class="makro-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a href="#home" class="makro-brand mb-2 d-inline-flex">
+            <span class="makro-brand-icon">J</span>
+            <span>JITENDRA KUMAR JENA</span>
+          </a>
+          <div class="footer-copy">
+            Python Full-Stack Developer &amp; Quality Analyst • Kendrapara, Odisha, India
+          </div>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#home" class="footer-link">Overview</a></li>
+          <li><a href="#capabilities" class="footer-link">Capabilities</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#experience" class="footer-link">Experience</a></li>
+          <li><a href="https://github.com/Jitendra14-4" target="_blank" rel="noopener" class="footer-link"><i class="bi bi-github"></i> GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jitendrax144/" target="_blank" rel="noopener" class="footer-link"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center pt-4 mt-4 border-top text-muted small flex-wrap gap-2">
+        <span>&copy; 2026 Jitendra Kumar Jena. All rights reserved.</span>
+        <span>Crafted in the Makro Framer Design Aesthetic.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Makro App Script -->
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

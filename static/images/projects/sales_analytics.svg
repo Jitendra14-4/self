@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="makroBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2b2f" />
+      <stop offset="100%" stop-color="#1f2022" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#makroBg2)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  
+  <!-- Header -->
+  <rect x="24" y="20" width="752" height="42" rx="8" fill="#35363b" />
+  <circle cx="48" cy="41" r="5" fill="#ef4444" />
+  <circle cx="66" cy="41" r="5" fill="#f59e0b" />
+  <circle cx="84" cy="41" r="5" fill="#10b981" />
+  <text x="400" y="46" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Sales Data Analytics • Pandas &amp; SQL Executive Dashboard</text>
+  <rect x="670" y="30" width="90" height="22" rx="11" fill="#c0adff" />
+  <text x="715" y="45" fill="#242426" font-family="'Fragment Mono', monospace" font-size="10" font-weight="bold" text-anchor="middle">SQL + BI</text>
+
+  <!-- Metric Summary Cards -->
+  <g transform="translate(24, 78)">
+    <rect x="0" y="0" width="176" height="74" rx="10" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="16" y="24" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">TOTAL REVENUE</text>
+    <text x="16" y="52" fill="#d9ff5c" font-family="'Inter', sans-serif" font-size="20" font-weight="bold">$4.28M</text>
+    <text x="110" y="52" fill="#10b981" font-family="'Fragment Mono', monospace" font-size="11">+18.4%</text>
+
+    <rect x="192" y="0" width="176" height="74" rx="10" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="208" y="24" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">PROFIT MARGIN</text>
+    <text x="208" y="52" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="20" font-weight="bold">32.6%</text>
+    <text x="300" y="52" fill="#10b981" font-family="'Fragment Mono', monospace" font-size="11">+4.2%</text>
+
+    <rect x="384" y="0" width="176" height="74" rx="10" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="400" y="24" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">TRANSACTIONS</text>
+    <text x="400" y="52" fill="#b8deff" font-family="'Inter', sans-serif" font-size="20" font-weight="bold">142,850</text>
+
+    <rect x="576" y="0" width="176" height="74" rx="10" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="592" y="24" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">AVG DEAL SIZE</text>
+    <text x="592" y="52" fill="#c0adff" font-family="'Inter', sans-serif" font-size="20" font-weight="bold">$1,890</text>
+  </g>
+
+  <!-- Big Interactive Chart Area -->
+  <g transform="translate(24, 168)">
+    <rect x="0" y="0" width="500" height="308" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="24" y="32" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Monthly Revenue &amp; Regional Profit Trajectory (Pandas Aggregation)</text>
+    
+    <!-- Chart Grid Lines -->
+    <line x1="24" y1="70" x2="476" y2="70" stroke="rgba(255,255,255,0.06)" />
+    <line x1="24" y1="130" x2="476" y2="130" stroke="rgba(255,255,255,0.06)" />
+    <line x1="24" y1="190" x2="476" y2="190" stroke="rgba(255,255,255,0.06)" />
+    <line x1="24" y1="250" x2="476" y2="250" stroke="rgba(255,255,255,0.06)" />
+
+    <!-- Revenue Trend Curve -->
+    <path d="M 40 230 Q 110 180, 180 200 T 320 120 T 460 85" fill="none" stroke="#d9ff5c" stroke-width="3" />
+    <path d="M 40 230 Q 110 180, 180 200 T 320 120 T 460 85 L 460 270 L 40 270 Z" fill="rgba(217, 255, 92, 0.08)" />
+
+    <!-- Secondary Line -->
+    <path d="M 40 250 Q 120 220, 200 180 T 340 160 T 460 130" fill="none" stroke="#c0adff" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Data Points -->
+    <circle cx="180" cy="200" r="5" fill="#d9ff5c" stroke="#242426" stroke-width="2"/>
+    <circle cx="320" cy="120" r="5" fill="#d9ff5c" stroke="#242426" stroke-width="2"/>
+    <circle cx="460" cy="85" r="5" fill="#d9ff5c" stroke="#242426" stroke-width="2"/>
+
+    <text x="40" y="280" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">Q1</text>
+    <text x="180" y="280" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">Q2</text>
+    <text x="320" y="280" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">Q3</text>
+    <text x="450" y="280" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="10">Q4</text>
+  </g>
+
+  <!-- Right Side Breakdown -->
+  <g transform="translate(540, 168)">
+    <rect x="0" y="0" width="236" height="308" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)"/>
+    <text x="20" y="32" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Top Sales Segments</text>
+
+    <!-- Bar 1 -->
+    <text x="20" y="70" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="11">Enterprise SaaS</text>
+    <text x="180" y="70" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="11">46%</text>
+    <rect x="20" y="80" width="196" height="8" rx="4" fill="#35363b"/>
+    <rect x="20" y="80" width="90" height="8" rx="4" fill="#d9ff5c"/>
+
+    <!-- Bar 2 -->
+    <text x="20" y="125" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="11">Fintech Core</text>
+    <text x="180" y="125" fill="#c0adff" font-family="'Fragment Mono', monospace" font-size="11">32%</text>
+    <rect x="20" y="135" width="196" height="8" rx="4" fill="#35363b"/>
+    <rect x="20" y="135" width="62" height="8" rx="4" fill="#c0adff"/>
+
+    <!-- Bar 3 -->
+    <text x="20" y="180" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="11">AgriTech Systems</text>
+    <text x="180" y="180" fill="#b8deff" font-family="'Fragment Mono', monospace" font-size="11">22%</text>
+    <rect x="20" y="190" width="196" height="8" rx="4" fill="#35363b"/>
+    <rect x="20" y="190" width="43" height="8" rx="4" fill="#b8deff"/>
+
+    <!-- SQL Pipeline Note -->
+    <rect x="16" y="226" width="204" height="66" rx="8" fill="#35363b"/>
+    <text x="26" y="248" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">PIPELINE VERIFICATION</text>
+    <text x="26" y="268" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="11">SQL queries parameterized</text>
+    <text x="26" y="282" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="11">Zero aggregation lag.</text>
+  </g>
+</svg>

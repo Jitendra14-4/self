@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="makroBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2b2f" />
+      <stop offset="100%" stop-color="#1f2022" />
+    </linearGradient>
+    <filter id="softGlow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#makroBg1)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  
+  <!-- Window Header -->
+  <rect x="24" y="20" width="752" height="42" rx="8" fill="#35363b" />
+  <circle cx="48" cy="41" r="5" fill="#ef4444" />
+  <circle cx="66" cy="41" r="5" fill="#f59e0b" />
+  <circle cx="84" cy="41" r="5" fill="#10b981" />
+  <text x="400" y="46" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Student Management System • RAG QA Chatbot Engine</text>
+  <rect x="670" y="30" width="90" height="22" rx="11" fill="#d9ff5c" />
+  <text x="715" y="45" fill="#242426" font-family="'Fragment Mono', monospace" font-size="10" font-weight="bold" text-anchor="middle">90% ACC</text>
+
+  <!-- Left Sidebar -->
+  <rect x="24" y="78" width="220" height="398" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)" />
+  <text x="44" y="110" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="11" font-weight="bold">MODULE NAVIGATION</text>
+
+  <g transform="translate(40, 130)" font-family="'Inter', sans-serif" font-size="12">
+    <rect x="0" y="0" width="188" height="36" rx="8" fill="rgba(217, 255, 92, 0.12)" stroke="#d9ff5c" stroke-width="1"/>
+    <text x="16" y="23" fill="#d9ff5c" font-weight="600">✦ RAG QA Assistant</text>
+
+    <rect x="0" y="48" width="188" height="36" rx="8" fill="#2d2e33"/>
+    <text x="16" y="71" fill="#ebeff5">Student Registry</text>
+
+    <rect x="0" y="96" width="188" height="36" rx="8" fill="#2d2e33"/>
+    <text x="16" y="119" fill="#ebeff5">Course Enrollments</text>
+
+    <rect x="0" y="144" width="188" height="36" rx="8" fill="#2d2e33"/>
+    <text x="16" y="167" fill="#ebeff5">Grading &amp; CGPA</text>
+
+    <rect x="0" y="192" width="188" height="36" rx="8" fill="#2d2e33"/>
+    <text x="16" y="215" fill="#ebeff5">Exam Time Tables</text>
+  </g>
+
+  <!-- Right Main Area: RAG Chatbot Interface -->
+  <rect x="260" y="78" width="516" height="398" rx="12" fill="#242426" stroke="rgba(255,255,255,0.06)" />
+  
+  <!-- Metric Pills Header -->
+  <g transform="translate(280, 98)">
+    <rect x="0" y="0" width="150" height="48" rx="8" fill="#35363b"/>
+    <text x="14" y="20" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">EMBEDDINGS CACHE</text>
+    <text x="14" y="38" fill="#d9ff5c" font-family="'Inter', sans-serif" font-size="14" font-weight="bold">RAM IN-MEMORY</text>
+
+    <rect x="162" y="0" width="150" height="48" rx="8" fill="#35363b"/>
+    <text x="176" y="20" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">CACHE RETRIEVAL</text>
+    <text x="176" y="38" fill="#c0adff" font-family="'Inter', sans-serif" font-size="14" font-weight="bold">&lt; 15ms LATENCY</text>
+
+    <rect x="324" y="0" width="150" height="48" rx="8" fill="#35363b"/>
+    <text x="338" y="20" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">RELATIONAL DB</text>
+    <text x="338" y="38" fill="#b8deff" font-family="'Inter', sans-serif" font-size="14" font-weight="bold">MYSQL 8.0</text>
+  </g>
+
+  <!-- Chat Messages -->
+  <!-- Student Query -->
+  <g transform="translate(280, 168)">
+    <rect x="160" y="0" width="314" height="44" rx="12" fill="#35363b"/>
+    <text x="176" y="27" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12">What are the criteria for semester exam eligibility?</text>
+  </g>
+
+  <!-- AI RAG Response -->
+  <g transform="translate(280, 226)">
+    <rect x="0" y="0" width="440" height="92" rx="12" fill="rgba(217, 255, 92, 0.08)" stroke="rgba(217, 255, 92, 0.3)"/>
+    <text x="18" y="24" fill="#d9ff5c" font-family="'Fragment Mono', monospace" font-size="10" font-weight="bold">✦ RAG VECTOR EMBEDDING SEARCH (CONFIDENCE: 92.4%)</text>
+    <text x="18" y="46" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12">Students require minimum 75% lecture attendance across all subjects</text>
+    <text x="18" y="66" fill="#ebeff5" font-family="'Inter', sans-serif" font-size="12">and clearance of institutional dues before hall ticket dispatch.</text>
+    <text x="18" y="82" fill="#a5b2cf" font-family="'Fragment Mono', monospace" font-size="9">Source: University Academic Ordinance Doc Ref #BTECH-2024</text>
+  </g>
+
+  <!-- Query Input Box -->
+  <g transform="translate(280, 396)">
+    <rect x="0" y="0" width="474" height="48" rx="24" fill="#35363b" stroke="rgba(255,255,255,0.12)"/>
+    <text x="20" y="29" fill="#a5b2cf" font-family="'Inter', sans-serif" font-size="12">Ask RAG Chatbot anything regarding courses or exams...</text>
+    <circle cx="448" cy="24" r="16" fill="#d9ff5c"/>
+    <path d="M443 24 L447 20 L452 24 M447 20 L447 28" stroke="#242426" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
